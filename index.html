@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Estudiantil</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #51545f 0%, #53485e 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+        }
+        
+        section {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .sobre-mi p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .contacto-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .contacto-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            background: #f5f5f5;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        
+        .contacto-item:hover {
+            transform: translateX(10px);
+            background: #e8e8f5;
+        }
+        
+        .contacto-item strong {
+            color: #667eea;
+            min-width: 100px;
+        }
+        
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Miguel Villa</h1>
+            <p class="subtitle">Estudiante de Ingeniería</p>
+        </header>
+        
+        <section class="sobre-mi">
+            <h2>Sobre Mí</h2>
+            <p>
+                ¡Hola! Soy Miguel Villa, estudiante de Ingeniería en Sistemas. 
+                Me apasiona la tecnología y el desarrollo de software, especialmente el desarrollo web 
+                y la inteligencia artificial.
+            </p>
+            <p>
+                Durante mi carrera he aprendido diversos lenguajes de programación como Python, JavaScript 
+                y Java. Me gusta trabajar en proyectos que combinen creatividad con soluciones técnicas 
+                innovadoras.
+            </p>
+            <p>
+                Actualmente estoy enfocado en mejorar mis habilidades en desarrollo full-stack y 
+                machine learning. En mi tiempo libre disfruto leer sobre nuevas tecnologías, 
+                practicar deportes y colaborar en proyectos open source.
+            </p>
+        </section>
+        
+        <section class="contacto">
+            <h2>Contacto</h2>
+            <div class="contacto-info">
+                <div class="contacto-item">
+                    <strong>Email:</strong>
+                    <span>miguel.villa@email.com</span>
+                </div>
+                <div class="contacto-item">
+                    <strong>Teléfono:</strong>
+                    <span>+56 9 1234 5678</span>
+                </div>
+                <div class="contacto-item">
+                    <strong>LinkedIn:</strong>
+                    <span>linkedin.com/in/miguelvilla</span>
+                </div>
+                <div class="contacto-item">
+                    <strong>GitHub:</strong>
+                    <span>github.com/miguelvilla</span>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>&copy; 2026 Miguel Villa. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
